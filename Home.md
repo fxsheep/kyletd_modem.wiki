@@ -32,4 +32,7 @@ instuctions and their encodings, without any access to confidential documentatio
 encodings, combining block diagram of the DSP in public advertisements, it's possible to guess the meaning of them and have it checked by actually  
 running them on our own sc8810 devices. In the end, we may be able to (even) have some fun with these cores in our phones!  
 
-**We bought our phones AND their particular pieces of silicon inside, and we have right to run whatever we want to on them :)**   
+**We bought our phones AND their particular pieces of silicon inside, and we have right to run whatever we want to on them :)**
+
+
+**The fun starts [here](https://github.com/fxsheep/seewa-eks)**  
